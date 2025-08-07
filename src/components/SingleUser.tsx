@@ -21,7 +21,7 @@ interface User {
 
 const SingleUser = () => {
   const dataUsers: User[] = useSelector((state: RootState) => state.users);
-  const [gridDesign, setGridDesign] = useState(true);
+  const [gridDesign, setGridDesign] = useState(false);
   return (
     <>
       <div className="flex justify-end m-4">
